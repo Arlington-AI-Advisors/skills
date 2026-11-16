@@ -1,0 +1,19 @@
+{
+  "name": "arlington-ai-advisors",
+  "owner": {
+    "name": "Arlington AI Advisors"
+  },
+  "metadata": {
+    "description": "Skills from Arlington AI Advisors",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "openclaw-studio",
+      "description": "Guided onboarding that designs, builds, and activates an OpenClaw AI studio for a non-technical business user",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/openclaw-studio"]
+    }
+  ]
+}

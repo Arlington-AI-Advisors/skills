@@ -1,0 +1,23 @@
+# --- Secrets: never commit these (adapted from OpenClaw's workspace .gitignore) ---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets*
+*secrets*.json
+*.token
+**/auth-profiles.json
+**/credentials/
+
+# --- OpenClaw runtime / state noise (not part of the owned workspace) ---
+**/sessions/
+**/*.log
+.openclaw-state/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
