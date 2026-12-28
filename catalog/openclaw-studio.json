@@ -1,0 +1,26 @@
+{
+  "name": "OpenClaw Studio",
+  "label": ["OpenClaw", "Studio"],
+  "added": "2026-11-16",
+  "tagline": "Design a small team of AI agents around your business, then bring it to life in Discord.",
+  "summary": "Your agent interviews you about your work, proposes a team of one to five AI teammates, and sets it up with you. It isn’t finished until one of them answers you in Discord.",
+  "for": "Business owners who want an AI team and don’t write code",
+  "stepsTitle": "It leads. You approve each step.",
+  "steps": [
+    ["Talk about your work", "A conversation of about 15 to 25 minutes: where your week goes, which tools you live in, and what you’d hand to a sharp new hire."],
+    ["Meet your team on paper", "It proposes one to five agents, what each one owns, and which of your tools they connect to. You change anything you like before it’s built."],
+    ["Let it build", "It checks how OpenClaw works today, then writes your team’s files into a folder you own."],
+    ["Bring it online", "It installs what’s needed, connects your AI account and walks you through creating the Discord bots, asking before each change to your computer."],
+    ["Say hello", "You message an agent and get a real reply. Then you get a short guide with the first things to try."]
+  ],
+  "prompts": [
+    "Help me set up an AI team for my business with OpenClaw.",
+    "I run a small firm and lose hours to research and follow-ups. Which AI agents would help?",
+    "Let’s pick up my AI studio setup where we left off."
+  ],
+  "know": [
+    ["It works best on a computer that stays on", "Your agents only answer while that computer is running. A dedicated machine is better than your daily laptop, and it should run just one studio."],
+    ["You’ll need Discord and an AI account", "Discord is free. The agents run on an AI subscription or an API key, and API use is billed separately. The setup helps you choose."],
+    ["A few steps are yours", "You create each agent’s bot in your browser, with guidance. The bots start with administrator access to your Discord server, which you can tighten later."]
+  ]
+}
