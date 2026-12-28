@@ -14,6 +14,13 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/openclaw-studio"]
+    },
+    {
+      "name": "keepsake-archive",
+      "description": "Turns your own texts, photos, songs and letters into a designed keepsake, such as a printed book, zine, card box or poster",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/keepsake-archive"]
     }
   ]
 }

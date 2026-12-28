@@ -1,0 +1,26 @@
+{
+  "name": "Keepsake Archive",
+  "label": ["Keepsake", "Archive"],
+  "added": "2026-12-27",
+  "tagline": "Turn your own texts, photos, songs and letters into something worth keeping.",
+  "summary": "Your agent helps you gather the real things you and your people have made, choose the best of them, and design a book, a zine, a box of cards or whatever suits you.",
+  "for": "Anniversaries, birthdays, weddings, farewells and memorials",
+  "stepsTitle": "You choose. The agent does the digging.",
+  "steps": [
+    ["Say who it’s for", "The occasion, the date, where the material lives, and anything to leave out. No format in mind? It suggests two or three that fit."],
+    ["Agree on privacy", "Before it opens a single message, you decide what it may read. Addresses, health, money and arguments stay out unless you say otherwise."],
+    ["Gather, then choose", "It pulls messages and photos into files on your computer, reads them, and proposes what belongs. Every quote is kept exactly as it was sent."],
+    ["Pick a direction", "You see two or three designs built from the same real content, each based on something particular to the people in it."],
+    ["Make it and check it", "One small piece first, then the rest. It looks over every page and prepares the files your printer needs."]
+  ],
+  "prompts": [
+    "I want to make something for my dad’s 70th from our texts and old photos.",
+    "Turn our group chat into a yearbook.",
+    "Help me make a small printed book of the first year with my partner."
+  ],
+  "know": [
+    ["What your agent reads leaves your computer", "Your files stay on your computer, but an AI agent sends what it reads to its model provider. Decide what you’re comfortable with before you start."],
+    ["You need an agent that can work on your computer", "It has to run commands and read files, with Python 3.9 or newer. Chrome is used to make PDFs. A chat-only assistant can help with choices and design, but can’t export messages or make the files."],
+    ["iMessage needs a Mac or an iPhone backup", "On a Mac, you’ll grant Full Disk Access to the app your agent runs in. WhatsApp, Android, Telegram, email and photos work on any system."]
+  ]
+}
