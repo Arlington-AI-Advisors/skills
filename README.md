@@ -51,9 +51,10 @@ text. The file sits outside the skill's folder so it isn't installed along with 
 | `know` | What to know first. Each item is a heading and a sentence or two. |
 
 The page's address is `/skills/<folder name>/`, and it's stored on the physical disk's NFC tag. **Never rename or
-delete a skill that's in `catalog/`**, or its disks stop working. The checks block this.
+delete a skill that's in `catalog/`**, or its disks stop working.
 
-Run the checks with `python3 scripts/check.py`. Merging to `main` rebuilds the website, so review changes here as
+Run `python3 scripts/check.py origin/main` before merging: it finds mistakes and removed skills, and GitHub doesn't run
+it for you. Merging to `main` rebuilds the website, so review changes here as
 carefully as changes to the site. This needs a `SITE_DEPLOY_TOKEN` secret: a fine-grained token for the
 `arlingtonaiadvisors-site` repo with **Actions: Read and write**. Without it, the site picks up changes the next time
 it deploys.

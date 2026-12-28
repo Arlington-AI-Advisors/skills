@@ -1,0 +1,23 @@
+name: Update the website
+
+# Rebuilds arlingtonaiadvisors.com when the skills change.
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  update-site:
+    name: Start the website pipeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::SITE_DEPLOY_TOKEN isn't set, so the website will pick this up the next time it deploys."
+            exit 0
+          fi
+          gh workflow run pipeline.yml --repo Arlington-AI-Advisors/arlingtonaiadvisors-site --ref main -f mode=auto
